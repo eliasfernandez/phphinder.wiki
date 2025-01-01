@@ -1,6 +1,5 @@
-## 🚀 Introducing PHPhinder & PHPhinder Bundle (Beta Release) 🎉
 
-After months of work, I’m excited to share PHPhinder, a lightweight PHP search engine, and its Symfony integration bundle! These tools make it simple to add search capabilities to your PHP or Symfony projects.
+After a few months of work, I’m excited to share PHPhinder, a lightweight PHP search engine, and its Symfony integration bundle! These tools make it simple to add search capabilities to your PHP or Symfony projects.
 
 ## 🔍 Key Features:
 
